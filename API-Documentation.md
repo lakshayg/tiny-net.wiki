@@ -160,7 +160,7 @@ A sequential network is a simple feed-forward neural network
 * [Adam](#class-adam)
 
 ### class SGD
-#### `SGD(lr=1e-1, momentum=0.9, nesterov=False)`
+#### `SGD(lr=1e-2, momentum=0.0, nesterov=False)`
 
 > ***Parameters:***
 
@@ -182,7 +182,7 @@ A sequential network is a simple feed-forward neural network
 > ***Returns:*** *None*
 
 ### class RMSProp
-#### `RMSProp(lr=1e-1, decay=0.9)`
+#### `RMSProp(lr=1e-3, decay=0.9)`
 
 > ***Parameters:***
 
@@ -193,7 +193,7 @@ A sequential network is a simple feed-forward neural network
 > ***Returns:*** *None*
 
 ### class Adam
-#### `Adam(lr=1e-1, beta1=0.9, beta2=0.999)`
+#### `Adam(lr=1e-3, beta1=0.9, beta2=0.999)`
 
 > ***Parameters:***
 
